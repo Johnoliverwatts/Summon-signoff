@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Summon Sign-Off</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <div class="eyebrow">YOUR PERSONAL SIGN-OFF ORACLE</div>
+    <h1>Summon Sign-Off</h1>
+    <p class="intro">A fresh farewell for every correspondence, courtesy of the damp and mysterious understory.</p>
+    <section class="card" aria-live="polite">
+      <div class="label">CURRENT SIGN-OFF</div>
+      <p id="signoff">Consulting the salamanders…</p>
+    </section>
+    <div class="actions">
+      <button id="insert" class="primary" disabled>Insert into email</button>
+      <button id="another" class="secondary" disabled>Summon another</button>
+    </div>
+    <p id="status" role="status">Loading Outlook…</p>
+    <p class="hint">Tip: click where you want the sign-off in your message, then choose “Insert into email.” It will be inserted at your cursor.</p>
+    <details>
+      <summary>About your collection</summary>
+      <p id="count"></p>
+      <p>Sign-offs are shuffled so each one appears once before the collection repeats. Your shuffle position is saved in this browser.</p>
+    </details>
+  </main>
+  <script src="taskpane.js"></script>
+</body>
+</html>

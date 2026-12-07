@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 22px; color: #242b25; background: #f5f6f1; font-family: "Segoe UI", Arial, sans-serif; }
+main { max-width: 440px; margin: 0 auto; }
+.eyebrow { color: #61745d; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; }
+h1 { margin: 8px 0; font-size: 25px; }
+.intro { color: #606a60; line-height: 1.45; font-size: 13px; }
+.card { margin: 22px 0 14px; padding: 18px; min-height: 120px; border: 1px solid #d9dfd3; border-radius: 12px; background: white; display: flex; flex-direction: column; justify-content: center; }
+.label { color: #71816b; font-size: 10px; font-weight: 700; letter-spacing: 1px; }
+#signoff { font-family: Georgia, serif; font-size: 19px; line-height: 1.35; margin: 12px 0 4px; }
+.actions { display: flex; flex-direction: column; gap: 9px; }
+button { border: 0; border-radius: 8px; padding: 12px 14px; font-size: 14px; font-weight: 600; cursor: pointer; }
+button:disabled { opacity: .45; cursor: default; }
+.primary { color: white; background: #426347; }
+.secondary { color: #344b38; background: #e3e9df; }
+#status { min-height: 18px; font-size: 12px; color: #52634f; }
+.hint, details { color: #687267; font-size: 12px; line-height: 1.5; }
+details { margin-top: 20px; }
+summary { cursor: pointer; font-weight: 600; }
